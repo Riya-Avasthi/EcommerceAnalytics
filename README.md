@@ -20,7 +20,7 @@ The project follows a structured workflow:
 | Pandas | Data manipulation and preprocessing |
 | Jupyter Notebook | Analysis and documentation |
 | Microsoft SQL Server | Data storage and warehouse development |
-| T-SQL | Data transformation, validation, and analytical queries |
+| SQL | Data transformation, validation, and analytical queries |
 | Power BI | Interactive dashboards and visualization |
 | DAX | Business metrics and KPI calculations |
 | Power Query | Data preparation for reporting |
