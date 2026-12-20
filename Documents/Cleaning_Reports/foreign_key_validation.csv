@@ -1,0 +1,7 @@
+relationship,child_records,unmatched_records,unmatched_percentage
+Orders → Customers,99441,0,0.0
+Order Items → Orders,112650,0,0.0
+Order Items → Products,112650,0,0.0
+Order Items → Sellers,112650,0,0.0
+Payments → Orders,103886,0,0.0
+Reviews → Orders,99224,0,0.0

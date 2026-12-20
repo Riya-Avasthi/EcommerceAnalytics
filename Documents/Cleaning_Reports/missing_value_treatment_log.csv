@@ -1,0 +1,7 @@
+dataset,column,missing_before,missing_after,treatment
+products,product_category_name,0,0,Replaced missing category with unknown
+reviews,review_comment_title,87658,87658,Preserved NULL: optional review text
+reviews,review_comment_message,58274,58274,Preserved NULL: optional review text
+orders,order_approved_at,160,160,Preserved NULL: potentially valid order lifecycle state
+orders,order_delivered_carrier_date,1783,1783,Preserved NULL: potentially valid order lifecycle state
+orders,order_delivered_customer_date,2965,2965,Preserved NULL: potentially valid order lifecycle state

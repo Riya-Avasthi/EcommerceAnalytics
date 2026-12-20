@@ -1,0 +1,9 @@
+dataset,key_columns,missing_key_rows,duplicate_key_rows,key_validation_status
+customers,customer_id,0,0,PASS
+orders,order_id,0,0,PASS
+order_items,"order_id, order_item_id",0,0,PASS
+payments,"order_id, payment_sequential",0,0,PASS
+reviews,"review_id, order_id",0,0,PASS
+products,product_id,0,0,PASS
+sellers,seller_id,0,0,PASS
+category_translation,product_category_name,0,0,PASS

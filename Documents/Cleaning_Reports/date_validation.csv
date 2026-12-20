@@ -1,0 +1,4 @@
+rule,invalid_records,total_records,invalid_percentage
+Approval before purchase,0,99441,0.0
+Delivery before purchase,0,99441,0.0
+Carrier handover before approval,1359,99441,1.366639514888225
