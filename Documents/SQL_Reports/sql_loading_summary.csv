@@ -1,0 +1,10 @@
+table_name,source_rows,status
+customers,99441,Loaded
+orders,99441,Loaded
+order_items,112650,Loaded
+payments,103886,Loaded
+reviews,99224,Loaded
+products,32951,Loaded
+sellers,3095,Loaded
+category_translation,71,Loaded
+geolocation,739512,Loaded

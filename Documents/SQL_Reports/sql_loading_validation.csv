@@ -1,0 +1,10 @@
+table_name,source_rows,sql_rows,difference,validation
+customers,99441,99441,0,PASS
+orders,99441,99441,0,PASS
+order_items,112650,112650,0,PASS
+payments,103886,103886,0,PASS
+reviews,99224,99224,0,PASS
+products,32951,32951,0,PASS
+sellers,3095,3095,0,PASS
+category_translation,71,71,0,PASS
+geolocation,739512,739512,0,PASS
