@@ -132,6 +132,15 @@ It reflects a hands-on approach to solving business problems through data engine
 
 ---
 
-**Author:** Riya Avasthi
+## 👩‍💻 About Me
 
-[GitHub Profile](https://github.com/Riya-Avasthi)
+Hi! I'm **Riya Avasthi**, a Computer Engineering graduate with an interest in Data Engineering, SQL, and building data-driven solutions.
+
+I enjoy working with data, solving practical problems, and developing systems that transform raw information into meaningful insights.
+
+I'm continuously learning and building practical projects to strengthen my understanding of data engineering concepts and real-world industry workflows.
+
+**Let's Connect:**
+
+- GitHub: [Riya-Avasthi](https://github.com/Riya-Avasthi)
+- LinkedIn: [Connect with me on LinkedIn](https://www.linkedin.com/in/riya-avasthi/)
